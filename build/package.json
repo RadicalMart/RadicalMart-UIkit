@@ -1,6 +1,6 @@
 {
 	"name": "radicalmart-uikit",
-	"version": "3.0.25-dev",
+	"version": "3.0.28",
 	"description": "UIkit overrides for RadicalMart",
 	"private": true,
 	"scripts": {
